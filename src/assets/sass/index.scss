@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+#body {
+  input::-webkit-outer-spin-button,
+  input::-webkit-inner-spin-button {
+    -webkit-appearance: none !important;
+    margin: 0;
+  }
+  input[type='number'] {
+    -moz-appearance: textfield;
+  }
+}
+.login {
+  background-color: rgba($color: #000000, $alpha: 1);
+}
+.team-search {
+  [type='search']::-webkit-search-cancel-button,
+  [type='search']::-webkit-search-decoration {
+    -webkit-appearance: none;
+    appearance: none;
+  }
+}
+.mult-carousel {
+  border-radius: 10px;
+  li {
+    border-radius: 10px;
+  }
+  img {
+    display: block;
+    height: 100%;
+    margin: auto;
+    width: 100%;
+    border-radius: 10px;
+  }
+}
